@@ -1,0 +1,57 @@
+{
+  "kelompok": 4,
+  "anggota": [
+    [
+      "Muhammad Kholil Anggoro Putro",
+      "26031554125"
+    ],
+    [
+      "Samrotus Sa'diyah",
+      "26031554009"
+    ],
+    [
+      "Eka Zahra Fitri Pratiwi",
+      "26031554109"
+    ],
+    [
+      "Hanna Hanifah Salsabila",
+      "26031554042"
+    ]
+  ],
+  "konfig": {
+    "seed": 4007,
+    "n_file": 200,
+    "delay_ms": [
+      40,
+      100
+    ],
+    "ukuran_kb": [
+      20,
+      60
+    ],
+    "n_gambar": 200,
+    "sisi_gambar": 64,
+    "ambang": 128,
+    "worker": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64
+    ],
+    "ulangan": 5,
+    "metode_start": "spawn",
+    "mode_uji_cepat": false
+  },
+  "konfig_id": "13ce2c58",
+  "spek": {
+    "python": "3.14.4",
+    "os": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "cpu_logis": 12,
+    "cpu_fisik": 6,
+    "ram_gb": 8.1,
+    "gil_aktif": true
+  }
+}

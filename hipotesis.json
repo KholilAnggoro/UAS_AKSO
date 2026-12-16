@@ -1,0 +1,41 @@
+{
+  "waktu": "2026-12-05T17:29:54",
+  "sidik": "109b7fc6f3c8",
+  "hipotesis": {
+    "W1-V2": {
+      "prediksi": "lebih cepat",
+      "speedup_4_worker": 3.0,
+      "alasan": "Threading diprediksi mempercepat download karena ketika satu thread menunggu jaringan, thread lain dapat mengerjakan download berikutnya."
+    },
+    "W1-V3": {
+      "prediksi": "lebih cepat",
+      "speedup_4_worker": 2.0,
+      "alasan": "Multiprocessing memungkinkan beberapa process mengerjakan download secara bersamaan, tetapi membutuhkan biaya pembuatan process."
+    },
+    "W1-V4": {
+      "prediksi": "lebih cepat",
+      "speedup_4_worker": 3.5,
+      "alasan": "Asyncio dapat mengatur banyak permintaan download melalui event loop tanpa harus membuat banyak thread."
+    },
+    "W2-V2": {
+      "prediksi": "sama",
+      "speedup_4_worker": 0.95,
+      "alasan": "Threading diprediksi tidak banyak mempercepat pengolahan gambar karena GIL membatasi eksekusi bytecode Python pada satu interpreter."
+    },
+    "W2-V3": {
+      "prediksi": "lebih cepat",
+      "speedup_4_worker": 2.5,
+      "alasan": "Multiprocessing dapat menjalankan beberapa process secara paralel sehingga pekerjaan pengolahan gambar dapat memanfaatkan beberapa core CPU."
+    },
+    "W2-V4a": {
+      "prediksi": "lebih lambat",
+      "speedup_4_worker": 0.9,
+      "alasan": "Coroutine biasa tidak dapat membagi pekerjaan CPU secara paralel ketika fungsi pengolahan gambar berjalan tanpa await."
+    },
+    "W2-V4b": {
+      "prediksi": "lebih cepat",
+      "speedup_4_worker": 2.3,
+      "alasan": "Asyncio dengan ProcessPoolExecutor dapat menyerahkan pekerjaan gambar ke process lain sehingga beberapa core CPU dapat bekerja bersamaan."
+    }
+  }
+}
